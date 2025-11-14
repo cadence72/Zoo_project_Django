@@ -1,0 +1,18 @@
+<h1 style="text-align:center;">{{ name }}</h1>
+
+<center>
+    <img src="{{ image }}" style="width:250px; height:250px;">
+</center>
+
+<div style="background-color:rgb(232, 150, 222);">
+    <p>Name: <b>{{ name }}</b></p>
+    <p>Age: <b>{{ age }}</b></p>
+    <p>Food: <b>{{ food }}</b></p>
+    <p>Care Taker: <b>{{ care_taker }}</b></p>
+
+    {% if donate %}
+        <button>Donate now</button>
+    {% else %}
+        <button>Not available</button>
+    {% endif %}
+</div>
